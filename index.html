@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conecta 60+ | Tecnologia mais simples, autonomia para todos</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo" onclick="document.getElementById('conteudo').focus();return false">Pular para o conteúdo</a>
+<header>
+ <div class="wrap topo">
+  <a class="logo" href="#inicio" aria-label="Conecta 60 mais, ir para o início"><span>60+</span> Conecta 60+</a>
+  <nav aria-label="Menu principal"><ul id="menu">
+   <li><a href="#inicio" data-v="inicio">Início</a></li>
+   <li><a href="#aprenda" data-v="aprenda">Aprenda</a></li>
+   <li><a href="#seguranca" data-v="seguranca">Segurança Digital</a></li>
+   <li><a href="#servicos" data-v="servicos">Serviços Digitais</a></li>
+   <li><a href="#sobre" data-v="sobre">Sobre</a></li>
+   <li><a href="#feedback" data-v="feedback">Fale Conosco</a></li>
+  </ul></nav>
+  <button class="btn sec" id="btnAcess" aria-expanded="false" aria-controls="painel">♿ Acessibilidade</button>
+ </div>
+ <div id="painel" hidden role="region" aria-label="Opções de acessibilidade">
+  <div class="wrap">
+   <button class="btn" id="aMais">Aumentar letras (A+)</button>
+   <button class="btn" id="aMenos">Diminuir letras (A−)</button>
+   <button class="btn" id="aContr" aria-pressed="false">Contraste elevado: desligado</button>
+   <button class="btn" id="aAnim" aria-pressed="false">Reduzir animações: desligado</button>
+   <button class="btn sec" id="aReset">Restaurar original</button>
+   <span id="aStatus" role="status" class="tag"></span>
+  </div>
+ </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+<div class="wrap">
+
+<section class="v" id="v-inicio" aria-labelledby="t-inicio">
+ <div class="hero">
+  <div>
+   <h1 id="t-inicio">A tecnologia pode ser mais simples do que você imagina!</h1>
+   <p>O Conecta 60+ é um projeto educativo que ensina, passo a passo e com calma, a usar o celular, os aplicativos e a internet com mais autonomia, confiança e segurança.</p>
+   <p><a class="btn" href="#aprenda">Quero aprender</a> <a class="btn sec" href="#seguranca">Aprenda a navegar com segurança</a></p>
+  </div>
+  <svg viewBox="0 0 240 220" role="img" aria-label="Ilustração: pessoa idosa sorrindo e segurando um celular com um coração na tela"><circle cx="120" cy="110" r="100" fill="var(--vdc)"/><circle cx="105" cy="70" r="30" fill="#e8b98f"/><path d="M72 62c4-30 56-34 66-4-14-10-44-14-66 4z" fill="#cfd6dc"/><path d="M60 170c4-40 24-62 46-62s42 22 46 62z" fill="var(--az)"/><rect x="128" y="104" width="46" height="78" rx="9" fill="#263746"/><rect x="133" y="112" width="36" height="62" rx="4" fill="#fff"/><path d="M151 150c-12-8-12-18-5-20 4-1 5 2 5 2s1-3 5-2c7 2 7 12-5 20z" fill="#d9534f"/><path d="M96 78q9 8 18 0" stroke="#263746" stroke-width="3" fill="none"/></svg>
+ </div>
+
+ <h2>O que você quer aprender hoje?</h2>
+ <div class="grade">
+  <a class="card" href="#aprenda" data-cat="Conhecendo o celular"><div class="ic" aria-hidden="true">📱</div><h3>Aprender a usar o celular</h3><p>Letras maiores, Wi-Fi, volume, câmera e contatos.</p></a>
+  <a class="card" href="#aprenda" data-cat="Comunicação"><div class="ic" aria-hidden="true">💬</div><h3>Conversar com familiares</h3><p>Mensagens, fotos e chamadas de vídeo.</p></a>
+  <a class="card" href="#aprenda" data-cat="Aplicativos"><div class="ic" aria-hidden="true">🧩</div><h3>Utilizar aplicativos</h3><p>Instalar, atualizar e reconhecer os oficiais.</p></a>
+  <a class="card" href="#seguranca"><div class="ic" aria-hidden="true">🛡️</div><h3>Navegar com segurança</h3><p>Hábitos simples para se proteger na internet.</p></a>
+  <a class="card" href="#seguranca"><div class="ic" aria-hidden="true">⚠️</div><h3>Reconhecer golpes virtuais</h3><p>Veja exemplos e sinais de alerta.</p></a>
+ </div>
+
+ <h2>Aprenda passo a passo</h2>
+ <ol>
+  <li>Escolha um assunto na página <a href="#aprenda">Aprenda</a>.</li>
+  <li>Toque no título do tutorial para abrir as instruções.</li>
+  <li>Siga uma etapa de cada vez, no seu ritmo. Pode repetir quantas vezes quiser.</li>
+  <li>Se preferir, peça a um familiar ou amigo para acompanhar você.</li>
+ </ol>
+
+ <div class="card dest"><h2 style="margin-top:0">Segurança digital em primeiro lugar</h2>
+  <p>Golpes virtuais costumam criar pressa e medo. Antes de clicar, pagar ou responder, pare e confirme por um canal oficial. Nenhum site ou dica elimina todo o risco, mas bons hábitos ajudam muito.</p>
+  <a class="btn vd" href="#seguranca">Ver orientações de segurança</a></div>
+
+ <h2>Por que a inclusão digital importa</h2>
+ <div class="grade">
+  <div class="card verde"><h3>Autonomia</h3><p>Resolver tarefas do dia a dia sem depender de outras pessoas.</p></div>
+  <div class="card verde"><h3>Convivência</h3><p>Ficar perto de quem mora longe, com mensagens e vídeo.</p></div>
+  <div class="card verde"><h3>Acesso a serviços</h3><p>Consultar informações e serviços públicos pela internet.</p></div>
+  <div class="card verde"><h3>Confiança</h3><p>Aprender no próprio ritmo, em qualquer idade.</p></div>
+ </div>
+</section>
+
+<section class="v" id="v-aprenda" aria-labelledby="t-aprenda">
+ <h1 id="t-aprenda">Aprenda a usar</h1>
+ <p>Tutoriais para quem nunca fez aquela tarefa. Os nomes dos menus podem mudar um pouco conforme a marca e o modelo do seu aparelho.</p>
+ <p id="filtros" role="group" aria-label="Filtrar por assunto"></p>
+ <div id="listaAprenda"></div>
+</section>
+
+<section class="v" id="v-seguranca" aria-labelledby="t-seguranca">
+ <h1 id="t-seguranca">Segurança digital</h1>
+ <p>Os golpistas tentam fazer você agir com pressa. O melhor remédio é parar, respirar e confirmar. Estes conteúdos ajudam, mas não garantem proteção total.</p>
+ <h2>Quadro de orientações</h2>
+ <ul class="regras">
+  <li><strong>Nunca</strong> compartilhe suas senhas.</li>
+  <li><strong>Não informe</strong> códigos recebidos por SMS ou aplicativos.</li>
+  <li><strong>Desconfie</strong> de pedidos urgentes de dinheiro.</li>
+  <li><strong>Não clique</strong> em links desconhecidos.</li>
+  <li><strong>Confirme</strong> pedidos diretamente com a pessoa ou a instituição, por canais oficiais.</li>
+ </ul>
+ <h2>Assuntos importantes</h2>
+ <p><span class="tag">Golpes pelo WhatsApp</span><span class="tag">Falsas mensagens de bancos</span><span class="tag">Links suspeitos</span><span class="tag">Falsas promoções</span><span class="tag">Golpes envolvendo familiares</span><span class="tag">Falsos atendentes</span><span class="tag">Senhas e códigos</span><span class="tag">Informações pessoais</span></p>
+ <h2>Aprenda a identificar um golpe</h2>
+ <p>Mensagens fictícias, criadas só para ensinar. Abra cada exemplo para ver os sinais de alerta.</p>
+ <div id="exemplos"></div>
+ <h2>Caí em um golpe. E agora?</h2>
+ <button class="btn" id="btnGolpe" aria-expanded="false" aria-controls="passosGolpe">O que fazer se eu cair em um golpe?</button>
+ <div id="passosGolpe" class="card" hidden style="margin-top:1rem">
+  <p><strong>Não se culpe: qualquer pessoa pode ser enganada.</strong> Faça com calma:</p>
+  <ol>
+   <li>Interrompa o contato com o possível golpista.</li>
+   <li>Não faça novos pagamentos nem transferências.</li>
+   <li>Se houve dinheiro ou cartão envolvido, ligue para o seu banco pelo telefone oficial (o do cartão ou do aplicativo oficial).</li>
+   <li>Proteja suas contas e troque as senhas que podem ter sido comprometidas.</li>
+   <li>Guarde mensagens, prints e comprovantes.</li>
+   <li>Procure os canais oficiais adequados para registrar a ocorrência, como a delegacia ou a delegacia eletrônica do seu estado.</li>
+  </ol>
+  <p>Conte para alguém de confiança. Pedir ajuda ajuda a agir mais rápido.</p>
+ </div>
+</section>
+
+<section class="v" id="v-servicos" aria-labelledby="t-servicos">
+ <h1 id="t-servicos">Serviços digitais</h1>
+ <p>Orientações para o dia a dia. Nenhum tutorial aqui pede suas senhas ou dados pessoais. Nunca digite essas informações neste site.</p>
+ <div id="listaServicos"></div>
+</section>
+
+<section class="v" id="v-sobre" aria-labelledby="t-sobre">
+ <h1 id="t-sobre">Sobre o projeto</h1>
+ <p>O <strong>Conecta 60+</strong> é uma iniciativa <strong>educativa e acadêmica</strong>, desenvolvida como projeto de extensão universitária. Seu slogan é: <em>Tecnologia mais simples, autonomia para todos.</em></p>
+ <h2>Por que foi criado</h2>
+ <p>Muitas pessoas idosas enfrentam dificuldades com celulares, aplicativos e serviços online, e ficam expostas a golpes virtuais. O projeto reúne conteúdos simples e acolhedores para diminuir essas barreiras.</p>
+ <h2>Quem queremos beneficiar</h2>
+ <p>Pessoas com 60 anos ou mais, principalmente quem está começando, além de familiares e cuidadores que ajudam no aprendizado.</p>
+ <h2>Inclusão digital e ODS</h2>
+ <div class="grade">
+  <div class="card"><h3>ODS 4: Educação de Qualidade</h3><p>Aprender é possível em qualquer idade, com conteúdo claro e gratuito.</p></div>
+  <div class="card"><h3>ODS 9: Indústria, Inovação e Infraestrutura</h3><p>Ampliar o acesso e o uso da tecnologia por mais pessoas.</p></div>
+ </div>
+</section>
+
+<section class="v" id="v-feedback" aria-labelledby="t-feedback">
+ <h1 id="t-feedback">Fale conosco</h1>
+ <p>Conte o que achou do site. <strong>Atenção:</strong> o envio é demonstrativo. Nenhuma resposta é guardada ou enviada. Não escreva dados pessoais sensíveis.</p>
+ <form id="form" novalidate>
+  <p><label for="nome">Seu nome (opcional)</label><input type="text" id="nome" autocomplete="given-name"></p>
+  <p><label for="faixa">Faixa etária</label><select id="faixa" aria-describedby="e-faixa"><option value="">Escolha uma opção</option><option>Menos de 60 anos</option><option>60 a 69 anos</option><option>70 a 79 anos</option><option>80 anos ou mais</option></select><span class="erro" id="e-faixa"></span></p>
+  <fieldset id="f-achou"><legend>Você conseguiu encontrar o que procurava?</legend><label class="op"><input type="radio" name="achou" value="sim"> Sim</label><label class="op"><input type="radio" name="achou" value="parte"> Em parte</label><label class="op"><input type="radio" name="achou" value="nao"> Não</label><span class="erro" id="e-achou"></span></fieldset>
+  <fieldset id="f-facil"><legend>O conteúdo foi fácil de entender?</legend><label class="op"><input type="radio" name="facil" value="sim"> Sim</label><label class="op"><input type="radio" name="facil" value="parte"> Em parte</label><label class="op"><input type="radio" name="facil" value="nao"> Não</label><span class="erro" id="e-facil"></span></fieldset>
+  <p><label for="interesse">Qual conteúdo achou mais interessante?</label><select id="interesse" aria-describedby="e-interesse"><option value="">Escolha uma opção</option><option>Aprenda a usar</option><option>Segurança digital</option><option>Serviços digitais</option><option>Sobre o projeto</option></select><span class="erro" id="e-interesse"></span></p>
+  <p><label for="melhorar">O que podemos melhorar? (opcional)</label><textarea id="melhorar" rows="4" maxlength="500"></textarea></p>
+  <fieldset id="f-nota"><legend>Avaliação geral da plataforma</legend><label class="op"><input type="radio" name="nota" value="5"> Excelente</label><label class="op"><input type="radio" name="nota" value="4"> Boa</label><label class="op"><input type="radio" name="nota" value="3"> Regular</label><label class="op"><input type="radio" name="nota" value="2"> Ruim</label><span class="erro" id="e-nota"></span></fieldset>
+  <button class="btn" type="submit">Enviar avaliação (demonstração)</button>
+ </form>
+ <div id="resumoErro" class="erro" role="alert" tabindex="-1"></div>
+ <div id="confirma" class="ok" role="status" tabindex="-1" hidden><strong>Obrigado!</strong> Sua avaliação foi preenchida corretamente. Como este site é uma demonstração acadêmica, nada foi enviado ou armazenado. <a href="#inicio">Voltar ao início</a></div>
+</section>
+
+</div>
+</main>
+
+<footer><div class="wrap">
+ <p><strong>Conecta 60+</strong>: projeto educativo de extensão universitária. Tecnologia mais simples, autonomia para todos.</p>
+ <ul><li><a href="#inicio">Início</a></li><li><a href="#aprenda">Aprenda</a></li><li><a href="#seguranca">Segurança Digital</a></li><li><a href="#servicos">Serviços Digitais</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#feedback">Fale Conosco</a></li></ul>
+ <p>Os conteúdos são educativos e não substituem orientação de bancos ou órgãos oficiais.</p>
+</div></footer>
+
+<script src="js/utils.js"></script>
+<script src="js/tutorials.js"></script>
+<script src="js/accessibility.js"></script>
+<script src="js/feedback.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
